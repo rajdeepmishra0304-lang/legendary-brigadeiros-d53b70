@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campus Pitch Competition 2026 — E-Cell × IDC | NEC 2026</title>
+<meta name="description" content="Pitch your idea at the Campus Startup Pitch Competition 2026, organized by E-Cell and IDC as part of National Entrepreneurship Challenge 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #F7F1E3;
+    --bg-soft: #14284A;
+    --surface: #FFFDF7;
+    --surface-2: #FBF3DE;
+    --line: #E4D9BC;
+    --text: #16294B;
+    --text-mute: #4E5A78;
+    --text-dim: #838EA8;
+    --cream: #F7F1E3;
+    --navy: #16294B;
+    --navy-2: #1E3A66;
+    --blue: #16294B;
+    --violet: #1E3A66;
+    --cyan: #F4B93C;
+    --amber: #F0631A;
+    --grad-1: linear-gradient(135deg, var(--amber), var(--cyan));
+    --grad-2: linear-gradient(120deg, var(--navy), var(--navy-2));
+    --grad-warm: linear-gradient(120deg, var(--amber), var(--cyan));
+    --grad-signal: linear-gradient(180deg, var(--navy), var(--amber) 45%, var(--cyan));
+    --radius-lg: 22px;
+    --radius-md: 16px;
+    --radius-sm: 10px;
+    --display: 'Anton', sans-serif;
+    --body: 'Poppins', sans-serif;
+    --mono: 'Poppins', sans-serif;
+    --maxw: 1120px;
+  }
+
+  *{ box-sizing: border-box; margin:0; padding:0; }
+  html{ scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior: auto; }
+    *{ animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  }
+
+  body{
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--body);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  a{ color: inherit; text-decoration: none; }
+  ul{ list-style: none; }
+  img,svg{ display:block; max-width:100%; }
+
+  .wrap{
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  section{ position: relative; padding: 96px 0; }
+  @media (max-width: 720px){ section{ padding: 72px 0; } }
+
+  .eyebrow{
+    font-family: var(--mono);
+    font-weight: 700;
+    font-size: 12.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--amber);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 18px;
+    background: rgba(240,99,26,0.09);
+    border: 1px solid rgba(240,99,26,0.25);
+    padding: 6px 14px;
+    border-radius: 999px;
+  }
+  .eyebrow::before{
+    content:"";
+    width: 6px; height:6px;
+    border-radius: 50%;
+    background: var(--amber);
+  }
+  .journey .eyebrow, .register .eyebrow{
+    color: var(--cyan);
+    background: rgba(244,185,60,0.14);
+    border-color: rgba(244,185,60,0.35);
+  }
+  .journey .eyebrow::before, .register .eyebrow::before{ background: var(--cyan); }
+
+  h1,h2,h3,h4{ font-family: var(--display); font-weight: 400; letter-spacing: 0.01em; text-transform: uppercase; }
+
+  .h2{
+    font-size: clamp(28px, 4.4vw, 42px);
+    line-height: 1.1;
+    margin-bottom: 14px;
+  }
+  .section-sub{
+    color: var(--text-mute);
+    max-width: 560px;
+    font-size: 16px;
+  }
+  .section-head{ margin-bottom: 48px; }
+
+  .gradient-text{
+    background: var(--grad-1);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* ---------- NAV ---------- */
+  header{
+    position: sticky; top:0; z-index: 100;
+    background: rgba(247,241,227,0.88);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    height: 68px;
+  }
+  .brand{
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: 17px;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    display:flex; align-items:center; gap:10px;
+    color: var(--navy);
+  }
+  .brand .dot{
+    width:10px; height:10px; border-radius:50%;
+    background: var(--grad-1);
+  }
+  .brand span.mute{ color: var(--text-dim); font-weight:500; text-transform: none; }
+  .nav-cta{
+    font-family: var(--body);
+    font-weight: 700;
+    font-size: 13.5px;
+    padding: 10px 20px;
+    border-radius: 999px;
+    background: var(--grad-1);
+    color: #fff;
+    box-shadow: 0 0 0 1px rgba(255,255,255,0.12) inset;
+    transition: transform .2s ease, box-shadow .2s ease;
+    white-space: nowrap;
+  }
+  .nav-cta:hover{ transform: translateY(-1px); box-shadow: 0 6px 18px -6px rgba(240,99,26,0.5); }
+
+  /* ---------- SIGNAL SPINE (signature element) ---------- */
+  .signal-spine{
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 2px;
+    height: 100%;
+    transform: translateX(-50%);
+    background: linear-gradient(180deg, transparent, rgba(22,41,75,0.30) 8%, rgba(240,99,26,0.35) 50%, rgba(244,185,60,0.35) 92%, transparent);
+    pointer-events: none;
+    z-index: 0;
+  }
+  @media (max-width: 900px){ .signal-spine{ display:none; } }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    padding-top: 88px;
+    padding-bottom: 72px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before{
+    content:"";
+    position:absolute;
+    inset: -20% -10% auto -10%;
+    height: 620px;
+    background:
+      radial-gradient(420px 320px at 18% 20%, rgba(244,185,60,0.28), transparent 70%),
+      radial-gradient(380px 300px at 82% 10%, rgba(240,99,26,0.20), transparent 70%),
+      radial-gradient(340px 280px at 55% 45%, rgba(22,41,75,0.08), transparent 70%);
+    filter: blur(10px);
+    z-index: 0;
+  }
+  .hero-inner{ position: relative; z-index: 1; text-align: center; }
+
+  .hero-badge{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family: var(--body);
+    font-weight: 600;
+    font-size: 13px;
+    color: var(--text-mute);
+    border: 1px solid var(--line);
+    background: var(--surface);
+    padding: 8px 16px;
+    border-radius: 999px;
+    margin-bottom: 28px;
+  }
+  .hero-badge b{
+    color: var(--amber);
+    font-weight: 700;
+  }
+
+  .hero-title{
+    font-size: clamp(46px, 10vw, 92px);
+    line-height: 0.96;
+    letter-spacing: 0.01em;
+  }
+  .hero-title .line{
+    display:block;
+  }
+  .hero-title .line:nth-child(1){ color: var(--navy); }
+  .hero-title .line:nth-child(2){ color: var(--amber); }
+  .hero-title .line:nth-child(3){ background: var(--grad-1); -webkit-background-clip:text; background-clip:text; color:transparent; }
+
+  .hero-tagline{
+    display: inline-block;
+    font-family: var(--display);
+    font-size: clamp(15px, 2vw, 18px);
+    font-weight: 400;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--cream);
+    background: var(--navy);
+    padding: 12px 26px;
+    border-radius: 999px;
+    margin-top: 28px;
+    transform: rotate(-1deg);
+    box-shadow: 0 6px 18px -8px rgba(22,41,75,0.5);
+  }
+  .hero-org{
+    color: var(--text-mute);
+    font-size: 15px;
+    margin-top: 16px;
+    font-family: var(--body);
+    letter-spacing: 0.01em;
+  }
+  .hero-org b{ color: var(--navy); font-weight: 700; }
+
+  .hero-desc{
+    max-width: 560px;
+    margin: 26px auto 0;
+    color: var(--text-mute);
+    font-size: 16.5px;
+  }
+
+  .hero-byline{
+    margin-top: 22px;
+    font-size: 13.5px;
+    color: var(--text-dim);
+    font-style: italic;
+  }
+  .hero-ctas{
+    display:flex; gap:14px; justify-content:center; flex-wrap: wrap;
+    margin-top: 38px;
+  }
+  .btn{
+    font-family: var(--body);
+    font-weight: 700;
+    font-size: 14.5px;
+    letter-spacing: 0.02em;
+    padding: 15px 30px;
+    border-radius: 999px;
+    display:inline-flex; align-items:center; gap:10px;
+    transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    cursor: pointer;
+    border: none;
+  }
+  .btn-primary{
+    background: var(--grad-1);
+    color: #fff;
+    box-shadow: 0 0 0 1px rgba(255,255,255,0.12) inset;
+  }
+  .btn-primary:hover{ transform: translateY(-2px); box-shadow: 0 10px 26px -8px rgba(240,99,26,0.5); }
+  .btn-ghost{
+    background: transparent;
+    color: var(--navy);
+    border: 2px solid var(--navy);
+  }
+  .btn-ghost:hover{ background: var(--navy); color: var(--cream); }
+  .journey .btn-ghost, .register .btn-ghost, .final-cta .btn-ghost{
+    color: var(--cream); border-color: var(--cream);
+  }
+  .journey .btn-ghost:hover, .register .btn-ghost:hover, .final-cta .btn-ghost:hover{
+    background: var(--cream); color: var(--navy);
+  }
+
+  .info-cards{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    max-width: 760px;
+    margin: 56px auto 0;
+    position: relative; z-index: 1;
+  }
+  @media (max-width: 680px){ .info-cards{ grid-template-columns: 1fr; } }
+  .info-card{
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    text-align: left;
+    display:flex; align-items:center; gap: 12px;
+  }
+  .info-card .info-icon{
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    background: var(--navy);
+    display:flex; align-items:center; justify-content:center;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+  .info-card .lbl{
+    font-family: var(--body);
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 4px;
+  }
+  .info-card .val{
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: 15px;
+    letter-spacing: 0.01em;
+    color: var(--navy);
+  }
+  .placeholder{ color: var(--text-dim); font-style: italic; font-weight: 500; text-transform: none; }
+
+  /* ---------- TEAM NOTE ---------- */
+  .team-note{ padding-top: 12px; padding-bottom: 48px; }
+  .note-card{
+    max-width: 680px;
+    margin: 0 auto;
+    background: var(--navy);
+    border-radius: var(--radius-lg);
+    padding: 36px 32px 28px;
+    position: relative;
+  }
+  .note-quote-mark{
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: 56px;
+    line-height: 1;
+    background: var(--grad-1);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 4px;
+  }
+  .note-text{
+    font-size: 16.5px;
+    color: var(--cream);
+    line-height: 1.65;
+  }
+  .note-text em{ color: var(--cyan); font-style: normal; font-weight: 700; }
+  .note-signoff{
+    display:flex; align-items:center; gap: 14px;
+    margin-top: 26px;
+  }
+  .avatar-stack{ display:flex; }
+  .avatar{
+    width: 38px; height: 38px;
+    border-radius: 50%;
+    display:flex; align-items:center; justify-content:center;
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: 15px;
+    color: var(--navy);
+    background: var(--cyan);
+    border: 2px solid var(--navy);
+  }
+  .avatar:nth-child(2){ background: var(--amber); color: #fff; margin-left: -12px; }
+  .note-signoff-text .name{ font-family: var(--body); font-size: 14.5px; font-weight: 700; color: var(--cream); }
+  .note-signoff-text .role{ font-size: 12.5px; color: rgba(247,241,227,0.6); text-transform: none; }
+
+  /* ---------- JOURNEY ---------- */
+  .journey{
+    background: var(--bg-soft);
+    color: var(--cream);
+  }
+  .journey .section-sub{ color: rgba(247,241,227,0.78); }
+  .journey-path{
+    display:flex;
+    flex-direction: column;
+    gap: 0;
+    max-width: 640px;
+    margin: 0 auto;
+  }
+  .journey-node{
+    display:flex;
+    gap: 20px;
+    padding: 6px 0;
+  }
+  .journey-node .rail{
+    display:flex; flex-direction:column; align-items:center;
+    flex-shrink: 0;
+  }
+  .journey-node .node-dot{
+    width: 16px; height:16px;
+    border-radius: 50%;
+    background: var(--bg-soft);
+    border: 2px solid var(--amber);
+    box-shadow: 0 0 0 4px rgba(240,99,26,0.18);
+    margin-top: 4px;
+    flex-shrink: 0;
+  }
+  .journey-node.final .node-dot{
+    border-color: var(--cyan);
+    box-shadow: 0 0 0 4px rgba(244,185,60,0.22);
+    background: var(--cyan);
+  }
+  .journey-node .rail-line{
+    width: 2px;
+    flex: 1;
+    background: linear-gradient(180deg, var(--amber), var(--cyan));
+    opacity: 0.55;
+    min-height: 40px;
+  }
+  .journey-node:last-child .rail-line{ display:none; }
+  .journey-content{ padding-bottom: 36px; }
+  .journey-content .jc-label{
+    font-family: var(--body);
+    font-weight: 700;
+    font-size: 11.5px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(247,241,227,0.55);
+  }
+  .journey-content h4{
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: 22px;
+    margin: 6px 0 6px;
+    color: var(--cream);
+  }
+  .journey-content p{ color: rgba(247,241,227,0.75); font-size: 14.5px; max-width: 440px; }
+  .journey-node.final .jc-label{ color: var(--cyan); }
+  .journey-node.final h4{ background: var(--grad-1); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .journey-note{
+    max-width: 640px;
+    margin: 10px auto 0;
+    background: var(--surface);
+    border: 1px dashed var(--line);
+    border-radius: var(--radius-md);
+    padding: 16px 18px;
+    color: var(--text-mute);
+    font-size: 13.5px;
+  }
+  .journey-note b{ color: var(--navy); }
+
+  /* ---------- CARDS GRID (why participate) ---------- */
+  .card-grid{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+  @media (max-width: 900px){ .card-grid{ grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 600px){ .card-grid{ grid-template-columns: 1fr; } }
+  .why-card{
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: 26px 22px;
+    transition: transform .25s ease, border-color .25s ease, background .25s ease;
+  }
+  .why-card:hover{
+    transform: translateY(-4px) rotate(-0.6deg);
+    border-color: rgba(240,99,26,0.45);
+    background: var(--surface-2);
+  }
+  .why-card .icon{
+    width: 42px; height: 42px;
+    border-radius: 50%;
+    display:flex; align-items:center; justify-content:center;
+    background: var(--navy);
+    margin-bottom: 18px;
+  }
+  .why-card h4{ font-family: var(--display); font-weight: 400; font-size: 18px; margin-bottom: 8px; color: var(--navy); }
+  .why-card p{ color: var(--text-mute); font-size: 14.5px; }
+
+  /* ---------- TWO COLUMN (who / what) ---------- */
+  .two-col{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+  }
+  @media (max-width: 800px){ .two-col{ grid-template-columns: 1fr; } }
+  .panel{
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: 30px 26px;
+  }
+  .panel h3{ font-family: var(--display); font-weight: 400; font-size: 22px; margin-bottom: 18px; color: var(--navy); }
+  .panel ul li{
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 14px;
+    color: var(--text-mute);
+    font-size: 15px;
+  }
+  .panel ul li::before{
+    content:"✓";
+    position:absolute; left:0; top:-1px;
+    width:20px; height:20px;
+    display:flex; align-items:center; justify-content:center;
+    border-radius: 50%;
+    background: var(--amber);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .panel ul li b{ color: var(--navy); font-weight: 700; }
+  .panel.navy{ background: var(--navy); border: none; }
+  .panel.navy h3, .panel.navy ul li{ color: var(--cream); }
+  .panel.navy ul li b{ color: var(--cream); }
+  .panel.navy ul li::before{ background: var(--cyan); color: var(--navy); }
+  .tag-row{ display:flex; flex-wrap:wrap; gap:8px; margin-top: 16px; }
+  .tag{
+    font-family: var(--body);
+    font-weight: 600;
+    font-size: 12.5px;
+    padding: 6px 13px;
+    border-radius: 999px;
+    background: rgba(240,99,26,0.08);
+    border: 1px solid rgba(240,99,26,0.25);
+    color: var(--amber);
+  }
+  .callout{
+    margin-top: 20px;
+    padding: 14px 16px;
+    border-radius: var(--radius-sm);
+    background: rgba(244,185,60,0.16);
+    border: 1px solid rgba(240,99,26,0.3);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--navy);
+  }
+
+  /* ---------- HOW IT WORKS (timeline) ---------- */
+  .timeline{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+  }
+  @media (max-width: 900px){ .timeline{ grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px){ .timeline{ grid-template-columns: 1fr; } }
+  .tl-step{
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 22px 18px;
+    position: relative;
+  }
+  .tl-step .num{
+    font-family: var(--body);
+    font-weight: 700;
+    font-size: 12px;
+    color: var(--amber);
+    letter-spacing: 0.06em;
+    margin-bottom: 14px;
+  }
+  .tl-step h4{ font-family: var(--display); font-weight: 400; font-size: 18px; margin-bottom: 8px; color: var(--navy); }
+  .tl-step p{ color: var(--text-mute); font-size: 13.5px; }
+
+  /* ---------- REGISTRATION ---------- */
+  .register{
+    background: var(--bg-soft);
+    color: var(--cream);
+  }
+  .register .section-sub{ color: rgba(247,241,227,0.78); }
+  .reg-steps{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    position: relative;
+  }
+  @media (max-width: 800px){ .reg-steps{ grid-template-columns: 1fr; } }
+  .reg-card{
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: 30px 26px;
+    display:flex; flex-direction:column;
+  }
+  .reg-card .step-num{
+    font-family: var(--body);
+    font-weight: 700;
+    font-size: 13px;
+    color: var(--amber);
+    letter-spacing: 0.06em;
+    margin-bottom: 10px;
+  }
+  .reg-card h3{ font-family: var(--display); font-weight: 400; font-size: 21px; margin-bottom: 10px; color: var(--navy); }
+  .reg-card p{ color: var(--text-mute); font-size: 14.5px; margin-bottom: 22px; flex-grow: 1; }
+  .reg-hint{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: rgba(244,185,60,0.16);
+    border: 1px solid rgba(240,99,26,0.3);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+    margin: -8px 0 20px;
+    font-size: 13.5px;
+    color: var(--navy);
+  }
+  .reg-hint b{ color: var(--amber); }
+  .reg-code{
+    display: inline-block;
+    align-self: flex-start;
+    font-family: var(--body);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    background: var(--navy);
+    color: var(--cream);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+  }
+  .reg-card .btn{ align-self: flex-start; }
+  .reg-note{
+    text-align:center;
+    margin-top: 22px;
+    font-family: var(--body);
+    font-weight: 600;
+    font-size: 13px;
+    color: rgba(247,241,227,0.75);
+    letter-spacing: 0.02em;
+  }
+  .reg-note b{ color: var(--cyan); }
+
+  /* ---------- PRIZES ---------- */
+  .prize-row{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+  @media (max-width: 700px){ .prize-row{ grid-template-columns: 1fr; } }
+  .prize-card{
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    padding: 30px 22px;
+    text-align:center;
+  }
+  .prize-card .medal{ font-size: 34px; margin-bottom: 14px; }
+  .prize-card h4{ font-family: var(--display); font-weight: 400; font-size: 18px; margin-bottom: 8px; color: var(--navy); }
+  .prize-card p{ color: var(--text-mute); font-size: 13.5px; }
+  .prize-card.first{ border-color: rgba(244,185,60,0.5); background: linear-gradient(160deg, rgba(244,185,60,0.16), var(--surface) 60%); }
+  .eureka-highlight{
+    margin-top: 26px;
+    text-align:center;
+    padding: 22px;
+    border-radius: var(--radius-lg);
+    background: rgba(244,185,60,0.14);
+    border: 1px solid rgba(240,99,26,0.3);
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--navy);
+    max-width: 700px;
+    margin-left: auto; margin-right: auto;
+  }
+
+  /* ---------- JUDGES ---------- */
+  .judges-placeholder{
+    text-align:center;
+    padding: 48px 24px;
+    border: 1px dashed var(--line);
+    border-radius: var(--radius-lg);
+    color: var(--text-mute);
+    font-size: 15px;
+    background: var(--surface);
+  }
+  .judges-placeholder b{ color: var(--text); }
+
+  /* ---------- FORMAT ---------- */
+  .format-grid{
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+  @media (max-width: 500px){ .format-grid{ grid-template-columns: 1fr; } }
+  .format-item{
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 18px;
+  }
+  .format-item .lbl{
+    font-family: var(--body);
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 8px;
+  }
+  .format-item .val{ font-family: var(--display); font-weight: 400; font-size: 16px; color: var(--navy); }
+
+  /* ---------- FAQ ---------- */
+  .faq-list{ max-width: 720px; margin: 0 auto; }
+  .faq-item{
+    border-bottom: 1px solid var(--line);
+  }
+  .faq-q{
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    color: var(--navy);
+    font-family: var(--body);
+    font-size: 16px;
+    font-weight: 600;
+    padding: 20px 4px;
+    display:flex; align-items:center; justify-content:space-between;
+    cursor: pointer;
+    gap: 16px;
+  }
+  .faq-q .plus{
+    font-family: var(--body);
+    font-weight: 700;
+    font-size: 20px;
+    color: var(--amber);
+    transition: transform .25s ease;
+    flex-shrink: 0;
+  }
+  .faq-item.open .faq-q .plus{ transform: rotate(45deg); }
+  .faq-a{
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .3s ease;
+  }
+  .faq-a p{
+    padding: 0 4px 20px;
+    color: var(--text-mute);
+    font-size: 14.5px;
+    max-width: 600px;
+  }
+
+  /* ---------- FINAL CTA ---------- */
+  .final-cta{
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    background: var(--navy);
+    color: var(--cream);
+  }
+  .final-cta::before{
+    content:"";
+    position:absolute; inset: 0;
+    background: radial-gradient(600px 300px at 50% 0%, rgba(244,185,60,0.20), transparent 70%);
+    z-index:0;
+  }
+  .final-cta-inner{ position: relative; z-index:1; }
+  .final-cta h2{
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(30px, 5.5vw, 50px);
+    line-height: 1.15;
+    margin-bottom: 30px;
+  }
+  .final-cta .l1{ color: var(--cream); display:block; }
+  .final-cta .l2{ background: var(--grad-1); -webkit-background-clip:text; background-clip:text; color:transparent; display:block; }
+  .final-cta .fine{
+    margin-top: 18px;
+    color: rgba(247,241,227,0.6);
+    font-family: var(--body);
+    font-weight: 600;
+    font-size: 13px;
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    padding: 56px 0 32px;
+    background: var(--navy);
+    color: var(--cream);
+  }
+  .footer-grid{
+    display:grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 32px;
+    margin-bottom: 40px;
+  }
+  @media (max-width: 800px){ .footer-grid{ grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 480px){ .footer-grid{ grid-template-columns: 1fr; } }
+  .footer-brand .brand{ margin-bottom: 12px; color: var(--cream); }
+  .footer-brand .brand span.mute{ color: rgba(247,241,227,0.5); }
+  .footer-brand p{ color: rgba(247,241,227,0.68); font-size: 13.5px; max-width: 280px; }
+  .footer-col h5{
+    font-family: var(--body);
+    font-weight: 700;
+    font-size: 11.5px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--cyan);
+    margin-bottom: 14px;
+  }
+  .footer-col li{ margin-bottom: 10px; }
+  .footer-col a{ color: rgba(247,241,227,0.75); font-size: 14px; transition: color .2s; }
+  .footer-col a:hover{ color: var(--amber); }
+  .footer-bottom{
+    border-top: 1px solid rgba(247,241,227,0.15);
+    padding-top: 24px;
+    display:flex; justify-content:space-between; flex-wrap: wrap; gap: 12px;
+    font-size: 12.5px;
+    color: rgba(247,241,227,0.55);
+    font-family: var(--body);
+  }
+
+  /* ---------- STICKY MOBILE CTA ---------- */
+  .sticky-cta{
+    position: fixed;
+    bottom: 0; left:0; right:0;
+    z-index: 90;
+    background: rgba(247,241,227,0.95);
+    backdrop-filter: blur(14px);
+    border-top: 1px solid var(--line);
+    padding: 12px 20px;
+    display: none;
+    justify-content: center;
+  }
+  .sticky-cta .btn{ width: 100%; justify-content: center; }
+  @media (max-width: 720px){ .sticky-cta{ display:flex; } body{ padding-bottom: 74px; } }
+
+  /* reveal on scroll */
+  .reveal{ opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.in{ opacity: 1; transform: translateY(0); }
+
+  :focus-visible{
+    outline: 2px solid var(--amber);
+    outline-offset: 3px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav wrap">
+    <a href="#top" class="brand"><span class="dot"></span>E-CELL <span class="mute">×</span> IDC</a>
+    <a href="#register" class="nav-cta">Register</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-badge">Part of the <b>NEC 2026</b> ecosystem</div>
+      <h1 class="hero-title">
+        <span class="line">PITCH.</span>
+        <span class="line">COMPETE.</span>
+        <span class="line">BUILD.</span>
+      </h1>
+      <p class="hero-tagline">Campus Startup Pitch Competition 2026</p>
+      <p class="hero-org">Organized by <b>E-Cell × IDC</b> — as part of <b>National Entrepreneurship Challenge 2026</b></p>
+      <p class="hero-desc">Got a startup idea, a problem that's been bugging you, or a product you think should exist? Bring it to the stage and pitch it to judges who've actually been there. No suits, no jargon — just you, your idea, and five minutes to make it count.</p>
+
+      <p class="hero-byline">Run by students, for students — with real judges and real stakes.</p>
+
+      <div class="hero-ctas">
+        <a href="#register" class="btn btn-primary">REGISTER NOW →</a>
+        <a href="#how-it-works" class="btn btn-ghost">HOW IT WORKS</a>
+      </div>
+
+      <div class="info-cards">
+        <div class="info-card">
+          <div class="info-icon">📅</div>
+          <div><div class="lbl">Event Date</div><div class="val">26 August 2026, 11:50 AM</div></div>
+        </div>
+        <div class="info-card">
+          <div class="info-icon">📍</div>
+          <div><div class="lbl">Venue</div><div class="val">Madhulimaey Hall</div></div>
+        </div>
+        <div class="info-card">
+          <div class="info-icon">⏰</div>
+          <div><div class="lbl">Reg. Deadline</div><div class="val">22 August 2026</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div style="position:relative;">
+  <div class="signal-spine" aria-hidden="true"></div>
+
+  <!-- ============ TEAM NOTE ============ -->
+  <section class="team-note reveal" id="team-note">
+    <div class="wrap">
+      <div class="note-card">
+        <div class="note-quote-mark">"</div>
+        <p class="note-text">We built this because we wished something like it existed when <em>we</em> were freshers with half-formed ideas and no idea where to take them. You don't need a pitch deck full of buzzwords or a company already running — just show up with something you actually care about. We'll handle the rest.</p>
+        <div class="note-signoff">
+          <div class="avatar-stack">
+            <span class="avatar">E</span>
+            <span class="avatar">I</span>
+          </div>
+          <div class="note-signoff-text">
+            <div class="name">The E-Cell × IDC Team</div>
+            <div class="role placeholder">Organizing Committee, 2026</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ IIT BOMBAY / EUREKA JOURNEY ============ -->
+  <section class="journey reveal" id="journey">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center; margin-left:auto; margin-right:auto;">
+        <div class="eyebrow" style="justify-content:center;">The Bigger Picture</div>
+        <h2 class="h2">Your Campus Pitch <span class="gradient-text">Could Go Further</span></h2>
+        <p class="section-sub" style="margin:0 auto;">This competition runs as part of NEC 2026. The strongest pitches on campus may earn a shot at moving into the wider Eureka ecosystem — through the official selection process.</p>
+      </div>
+
+      <div class="journey-path">
+        <div class="journey-node">
+          <div class="rail"><div class="node-dot"></div><div class="rail-line"></div></div>
+          <div class="journey-content">
+            <div class="jc-label">Stage 01</div>
+            <h4>Your Idea</h4>
+            <p>Whatever you're building or thinking about building — this is where it starts.</p>
+          </div>
+        </div>
+        <div class="journey-node">
+          <div class="rail"><div class="node-dot"></div><div class="rail-line"></div></div>
+          <div class="journey-content">
+            <div class="jc-label">Stage 02</div>
+            <h4>Campus Pitch</h4>
+            <p>Present it in front of judges at the campus-level competition.</p>
+          </div>
+        </div>
+        <div class="journey-node">
+          <div class="rail"><div class="node-dot"></div><div class="rail-line"></div></div>
+          <div class="journey-content">
+            <div class="jc-label">Stage 03</div>
+            <h4>Top Performers</h4>
+            <p>The strongest pitches from the campus round are identified.</p>
+          </div>
+        </div>
+        <div class="journey-node final">
+          <div class="rail"><div class="node-dot"></div></div>
+          <div class="journey-content">
+            <div class="jc-label">Stage 04 — Opportunity, not a guarantee</div>
+            <h4>Eureka Zonal Opportunity</h4>
+            <p>Eligible participants may get a chance to progress toward the Eureka zonal round, per official rules.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="journey-note">
+        <b>Note:</b> Participating in the campus competition does not automatically qualify you for Eureka or guarantee any outcome with IIT Bombay. Advancement is subject to the official Eureka selection process and rules.
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY PARTICIPATE ============ -->
+  <section class="reveal" id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Why Participate</div>
+        <h2 class="h2">Worth showing up for</h2>
+        <p class="section-sub">Five reasons it is worth the nerves.</p>
+      </div>
+      <div class="card-grid">
+        <div class="why-card">
+          <div class="icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M13 2 3 14h7l-1 8 11-14h-7l1-6z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </div>
+          <h4>Pitch Your Idea</h4>
+          <p>Present your startup or business idea in front of experienced judges.</p>
+        </div>
+        <div class="why-card">
+          <div class="icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M8 10h8M8 14h5M4 4h16v13H9l-5 5V4z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </div>
+          <h4>Get Real Feedback</h4>
+          <p>Receive questions and feedback from professionals and academics with entrepreneurship experience.</p>
+        </div>
+        <div class="why-card">
+          <div class="icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="#fff" stroke-width="1.8"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="#fff" stroke-width="1.8"/></svg>
+          </div>
+          <h4>Build Your Profile</h4>
+          <p>Add a meaningful entrepreneurship competition and achievement to your portfolio.</p>
+        </div>
+        <div class="why-card">
+          <div class="icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 4h7v7H4V4zm9 0h7v7h-7V4zM4 13h7v7H4v-7zm9 0h7v7h-7v-7z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </div>
+          <h4>Compete Beyond Campus</h4>
+          <p>Top performers may get an opportunity to progress toward the Eureka ecosystem.</p>
+        </div>
+        <div class="why-card">
+          <div class="icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="8" cy="9" r="3" stroke="#fff" stroke-width="1.8"/><circle cx="17" cy="9" r="3" stroke="#fff" stroke-width="1.8"/><path d="M2 20c0-3 2.7-5.5 6-5.5s6 2.5 6 5.5M13 14.7c2.8.3 5 2.6 5 5.3" stroke="#fff" stroke-width="1.8"/></svg>
+          </div>
+          <h4>Meet Other Builders</h4>
+          <p>Connect with students into startups, innovation, technology, and business.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHO / WHAT ============ -->
+  <section class="reveal" id="details">
+    <div class="wrap">
+      <div class="two-col">
+        <div class="panel navy">
+          <h3>Who Can Participate?</h3>
+          <ul>
+            <li><b>Any college student</b> — first year or final year, it doesn't matter.</li>
+            <li>Fly solo or bring your <b>crew</b>. Both work.</li>
+            <li>Teams can go up to <b>7 members</b>, per competition rules.</li>
+            <li>We'd suggest <b>1–3 people</b> though — easier to stay in sync on stage.</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>What Do I Pitch?</h3>
+          <p style="color:var(--text-mute); font-size:15px; margin-bottom:14px;">Any startup, business, product, or service idea. A few examples of what people bring:</p>
+          <div class="tag-row">
+            <span class="tag">Technology</span>
+            <span class="tag">Consumer Products</span>
+            <span class="tag">Social Impact</span>
+            <span class="tag">Sustainability</span>
+            <span class="tag">Education</span>
+            <span class="tag">FinTech</span>
+            <span class="tag">Healthcare</span>
+            <span class="tag">AI</span>
+            <span class="tag">+ anything viable</span>
+          </div>
+          <div class="callout">You don't need an existing company. A strong idea is enough to start.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="reveal" id="how-it-works">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Process</div>
+        <h2 class="h2">How it works</h2>
+        <p class="section-sub">Four steps between "I have an idea" and standing on stage.</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-step">
+          <div class="num">01 / REGISTER</div>
+          <h4>Register</h4>
+          <p>Complete the required Eureka registration, then submit the campus competition registration form.</p>
+        </div>
+        <div class="tl-step">
+          <div class="num">02 / PREPARE</div>
+          <h4>Prepare</h4>
+          <p>Shape your idea — business model, target market, value proposition — into a pitch.</p>
+        </div>
+        <div class="tl-step">
+          <div class="num">03 / PITCH</div>
+          <h4>Pitch</h4>
+          <p>Present in front of the judging panel at the campus competition.</p>
+        </div>
+        <div class="tl-step">
+          <div class="num">04 / STAND OUT</div>
+          <h4>Stand Out</h4>
+          <p>Top performers are identified; eligible participants may move toward the Eureka zonal opportunity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REGISTRATION ============ -->
+  <section class="register reveal" id="register">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center; margin-left:auto; margin-right:auto;">
+        <div class="eyebrow" style="justify-content:center;">Registration</div>
+        <h2 class="h2">Two steps. That's it.</h2>
+        <p class="section-sub" style="margin:0 auto;">Takes about five minutes. Both steps need to be done for your registration to count.</p>
+      </div>
+
+      <div class="reg-steps">
+        <div class="reg-card">
+          <div class="step-num">STEP 1 / 2</div>
+          <h3>Get Your Eureka ID</h3>
+          <p>Register on the official Eureka platform to obtain your Eureka ID. This is required before the campus registration.</p>
+          <div class="reg-hint">
+            <span>When asked how you heard about Eureka, select <b>NEC</b>. If it asks for the NEC ID, enter:</span>
+            <span class="reg-code">NEC2688819</span>
+          </div>
+          <a href="https://www.ecell.in/eureka/register" class="btn btn-primary" aria-label="Get your Eureka ID on the official Eureka platform" rel="noopener noreferrer" target="_blank">GET YOUR EUREKA ID →</a>
+        </div>
+        <div class="reg-card">
+          <div class="step-num">STEP 2 / 2</div>
+          <h3>Register for the Campus Pitch</h3>
+          <p>Fill out the college's local pitching competition registration form.</p>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLScOPfuwv6cIynSkOBN33xXr122V10u5Uwv-xaQVDjSLHL0qYA/viewform?usp=header" class="btn btn-primary" aria-label="Register for the campus pitch competition" rel="noopener noreferrer" target="_blank">REGISTER FOR THE CAMPUS PITCH →</a>
+        </div>
+      </div>
+
+      <p class="reg-note"><b>Both steps are required</b> to complete your registration.</p>
+    </div>
+  </section>
+
+  <!-- ============ PRIZES ============ -->
+  <section class="reveal" id="prizes">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center; margin-left:auto; margin-right:auto;">
+        <div class="eyebrow" style="justify-content:center;">Recognition</div>
+        <h2 class="h2">What's at stake</h2>
+        <p class="section-sub" style="margin:0 auto;">Certificates and recognition, presented by the organizing college club.</p>
+      </div>
+      <div class="prize-row">
+        <div class="prize-card first">
+          <div class="medal">🥇</div>
+          <h4>Winner</h4>
+          <p>Certificate of recognition from E-Cell × IDC.</p>
+        </div>
+        <div class="prize-card">
+          <div class="medal">🥈</div>
+          <h4>Runner-up</h4>
+          <p>Certificate of recognition from E-Cell × IDC.</p>
+        </div>
+        <div class="prize-card">
+          <div class="medal">🥉</div>
+          <h4>Second Runner-up</h4>
+          <p>Certificate of recognition from E-Cell × IDC.</p>
+        </div>
+      </div>
+      <div class="eureka-highlight">Top performers may be considered for advancement toward the Eureka zonal round, subject to official rules and selection.</div>
+    </div>
+  </section>
+
+  <!-- ============ JUDGES ============ -->
+  <section class="reveal" id="judges">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center; margin-left:auto; margin-right:auto;">
+        <div class="eyebrow" style="justify-content:center;">Judging Panel</div>
+        <h2 class="h2">Pitch to people who know the game</h2>
+      </div>
+      <div class="judges-placeholder">
+        The competition will be evaluated by external judges with backgrounds in entrepreneurship, business, startups, academia, or related fields.<br><br>
+        <b>Judge profiles will be published here once confirmed.</b>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FORMAT ============ -->
+  <section class="reveal" id="format">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">The Fine Print</div>
+        <h2 class="h2">Pitch format</h2>
+        <p class="section-sub">Here's what to expect on stage.</p>
+      </div>
+      <div class="format-grid">
+        <div class="format-item"><div class="lbl">Pitch Duration</div><div class="val">2 minutes</div></div>
+        <div class="format-item"><div class="lbl">Q&A with Judges</div><div class="val">3 minutes</div></div>
+        <div class="format-item"><div class="lbl">Slides Required?</div><div class="val">Compulsory</div></div>
+        <div class="format-item"><div class="lbl">Prototypes Allowed?</div><div class="val">Appreciated, not necessary</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="reveal" id="faq">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center; margin-left:auto; margin-right:auto;">
+        <div class="eyebrow" style="justify-content:center;">FAQ</div>
+        <h2 class="h2">Questions, answered</h2>
+        <p class="section-sub" style="margin:0 auto;">The stuff everyone asks in the group chat, answered once.</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">Do I need an existing startup?<span class="plus">+</span></button>
+          <div class="faq-a"><p>No. Participants may pitch a viable entrepreneurial idea, unless the official rules specify otherwise.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Can I participate alone?<span class="plus">+</span></button>
+          <div class="faq-a"><p>Yes, individual participation is allowed.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">How many people can be in a team?<span class="plus">+</span></button>
+          <div class="faq-a"><p>Up to 7 members, with 1–3 members recommended for easier pitching and coordination.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Do I need to register on Eureka?<span class="plus">+</span></button>
+          <div class="faq-a"><p>Yes, you must complete the required Eureka registration before completing the campus registration.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Is participation guaranteed to lead to Eureka?<span class="plus">+</span></button>
+          <div class="faq-a"><p>No. Top performers may receive an opportunity to progress toward the Eureka zonal round, according to the official selection process.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Can freshers participate?<span class="plus">+</span></button>
+          <div class="faq-a"><p>Yes, provided they meet the official eligibility requirements.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="final-cta reveal">
+    <div class="wrap final-cta-inner">
+      <h2>
+        <span class="l1">You don't need a company.</span>
+        <span class="l2">You need an idea worth pitching.</span>
+      </h2>
+      <a href="#register" class="btn btn-primary">REGISTER NOW →</a>
+      <p class="fine">Limited event capacity may apply.</p>
+    </div>
+  </section>
+
+  </div><!-- end signal spine wrap -->
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand"><span class="dot"></span>E-CELL <span class="mute">×</span> IDC</a>
+        <p>Campus Startup Pitch Competition 2026, organized by the Entrepreneurship Cell in collaboration with IDC at ITM University, Turari, Gwalior — as part of National Entrepreneurship Challenge 2026.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Organizers</h5>
+        <ul>
+          <li><a href="#">E-Cell</a></li>
+          <li><a href="#">IDC — Developer Club</a></li>
+          <li><a href="#">ITM University, Turari, Gwalior</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Ecosystem</h5>
+        <ul>
+          <li><a href="https://www.ecell.in/nec/" target="_blank" rel="noopener noreferrer">NEC 2026</a></li>
+          <li><a href="https://www.ecell.in/eureka/" target="_blank" rel="noopener noreferrer">Eureka — Official Site</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Connect</h5>
+        <ul>
+          <li><a href="tel:+916370205656">Ashrit Anshuman: +91 6370205656</a></li>
+          <li><a href="tel:+917067518767">Sahil Shekle: +91 7067518767</a></li>
+          <li><a href="tel:+918349949360">Rajdeep Mishra: +91 8349949360</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 E-Cell × IDC. Made by students, for students.</span>
+      <span>Not officially affiliated with or endorsed by IIT Bombay unless stated.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <a href="#register" class="btn btn-primary">REGISTER NOW →</a>
+</div>
+
+<script>
+  // Reveal on scroll
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => io.observe(el));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const q = item.querySelector('.faq-q');
+    const a = item.querySelector('.faq-a');
+    q.addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(o => {
+        o.classList.remove('open');
+        o.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
